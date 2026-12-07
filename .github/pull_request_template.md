@@ -56,6 +56,7 @@ Ensure the branch was up-to-date with the main branch when the tests were done.
 - [ ] I updated my branch with the main branch
 - [ ] I made corresponding changes to the documentation
 - [ ] I ensured numbers used in the system are kept in constants files
+- [ ] I added codeowners for new files when it is appropriate
 
 ## Testing & Review
 
